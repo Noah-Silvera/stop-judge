@@ -1,0 +1,9 @@
+{
+  "name": "stop-judge",
+  "version": "0.1.0",
+  "description": "A second model answers a coding agent's end-of-turn questions the way you would, in shadow mode, graded against your real answers and corrected with /teach-judge.",
+  "author": {
+    "name": "Noah Silvera"
+  },
+  "license": "MIT"
+}

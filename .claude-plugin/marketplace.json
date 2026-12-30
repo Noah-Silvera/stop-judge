@@ -1,0 +1,13 @@
+{
+  "name": "stop-judge",
+  "owner": {
+    "name": "Noah Silvera"
+  },
+  "plugins": [
+    {
+      "name": "stop-judge",
+      "source": "./",
+      "description": "A second model answers a coding agent's end-of-turn questions the way you would, in shadow mode, graded against your real answers and corrected with /teach-judge."
+    }
+  ]
+}
